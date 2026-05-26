@@ -1,0 +1,35 @@
+"""Telegram-inspired dark theme tokens."""
+
+# Core palette (Telegram Android / Desktop dark)
+BG_PRIMARY = "#17212b"
+BG_DEEP = "#0e1621"
+BG_SECONDARY = "#242f3d"
+BG_HOVER = "#2b3945"
+BG_INPUT = "#242f3d"
+
+TEXT_PRIMARY = "#ffffff"
+TEXT_SECONDARY = "#707579"
+TEXT_MUTED = "#5d6d7e"
+
+ACCENT = "#3390ec"
+ACCENT_HOVER = "#2b7fd4"
+ACCENT_PRESSED = "#2483d8"
+
+SUCCESS = "#4fae4e"
+DANGER = "#e53935"
+WARNING = "#e8a317"
+
+BORDER = "#2f3d4d"
+SCROLLBAR = "#384654"
+
+FONT_FAMILY = "Segoe UI"
+FONT_TITLE = (FONT_FAMILY, 22, "bold")
+FONT_HEADING = (FONT_FAMILY, 14, "bold")
+FONT_BODY = (FONT_FAMILY, 13)
+FONT_SMALL = (FONT_FAMILY, 11)
+FONT_MONO = ("Consolas", 12)
+
+CORNER_RADIUS = 12
+CORNER_RADIUS_SM = 8
+PAD = 16
+PAD_SM = 8
